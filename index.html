@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Репетитор по русскому языку</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="bubbleButton.css">
+</head>
+<body>
+    <div class="naviGate">
+        <input type="checkbox" id="burger-toggle" class="burger-checkbox">
+        
+        <label for="burger-toggle" class="burger-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <div class="selfach">
+            <a class="menu-link" href="#programm">Программы</a>
+            <a class="menu-link" href="#about">Обо мне</a>
+            <a class="menu-link" href="#feedback">Отзывы</a>
+            <a class="menu-link" href="#contact">Контакты</a>
+            
+        </div>
+        <button class="bubbly-button" onclick="openModal()">Записаться на занятие</button>
+    </div>
+
+
+    <div class="bannerButtons">
+        <img src="data/banner.png" alt="" class="banner" id="bannerImg">
+        <button class="zapiska" onclick="openModal()">
+            Записаться на занятие
+        </button>
+        
+    </div>
+
+
+    <br>
+    <br>
+
+    <h2 class="centrir" id="programm">Направления подготовки</h2>
+    <br>
+    <div class="okrDecoration"></div>
+    <div class="naprav">
+        <div class="cardochka">
+            <div class="headContentCard">
+                <span class="unicode-star">&#9733;</span>
+                <h2>ОГЭ / ЕГЭ</h2>
+            </div>
+            <p>Подготовка к государственным экзаменам по русскому языку: разбор всех типов заданий, устранение пробелов в занятиях, регулярная практика</p>
+        </div>
+        <div class="cardochka">
+            <div class="headContentCard">
+                <span class="unicode-star">&#9733;</span>
+                <h2>ВПР</h2>
+            </div>
+            <p>Подготовка к всероссийским проверочным работам с учетом требований текущего учебного года</p>
+        </div>
+        <div class="cardochka">
+            <div class="headContentCard">
+                <span class="unicode-star">&#9733;</span>
+                <h2>ДВИ</h2>
+            </div>
+            <p>Подготовка к дополнительным вступительным испытаниям: разбор структуры экзамена, практика выполнения заданий, развитие навыков анализа текста и написание сочинений.</p>
+        </div>
+        <div class="cardochka">
+            <div class="headContentCard">
+                <span class="unicode-star">&#9733;</span>
+                <h2>МЦКО</h2>
+            </div>
+            <p>Подготовка к диагностическим работам МЦКО, разбор типовых заданий и устранение пробелов в заданиях.</p>
+        </div>
+        <div class="cardochka">
+            <div class="headContentCard">
+                <span class="unicode-star">&#9733;</span>
+                <h2>ЕКГР</h2>
+            </div>
+            <p>Подготовка к единым городским контрольным работам, систематизация материала и практика выполнения заданий.</p>
+        </div>
+    </div>
+
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br id="about">
+    <br>
+    <br>
+    <div class="aboutME">
+        <div class="textrinfofo">
+            <h2 class="upperSupper">Привет! Я - Яна Хомич.</h2>
+            <div class="paddingTOON">
+                <p>Мне 33 года, и я тот самый репетитор, который искренне обожает русский язык и литературу. Уже 14 лет я помогаю ребятам без стресса и зубрежки готовиться к ОГЭ и ЕГЭ.</p>
+                <br>
+                <p>Я окончила Петрозаводский государственный университет, но не люблю скучные лекции. Вместо этого я создаю понятные методические материалы, по которым написать идеальное сочинение сможет каждый.</p>
+                <h3 class="upperDupper">Немного фактов обо мне:</h3>
+                <ul style="margin-left: 50px;">
+                    <li><b>Преподаю с душой.</b> Показываю, что русский язык — это не просто свод правил, а классная и логичная система.</li>
+                    <li><b>Знаю экзамены изнутри.</b> Постоянно учусь у экспертов и разработчиков ЕГЭ, поэтому даю только актуальную инфу без «воды».</li>
+                    <li><b>Ценю каждый балл.</b> Мои ученики добиваются отличных результатов, и их успехи — это моя главная гордость.</li>
+                </ul>
+                <p>Моё главное правило: подготовка к экзаменам может быть комфортной и результативной. Давайте ломать стереотипы вместе!</p>
+            </div>
+        </div>
+        <div class="podlojka"></div>
+        <img src="data/selphi.png" alt="" class="photoBG">
+    </div>
+
+    <br>
+    <br>
+    <br>
+    <div class="buttonConteiner" id="feedback">
+        <img src="data/loveLove.png" alt="" class="loviiUP">
+        <div style="padding: 10px;">
+            <div>
+                <p>Отзывы от моих любимых</p>
+            </div>
+            <div>
+                <p>Учеников и их родителей</p>
+            </div>
+        </div>
+        <img src="data/loveLove.png" alt="" class="loviiDown">
+    </div>
+
+    <br>
+    <br>
+    <div class="carousel-container">
+        <div class="carousel-track" id="auto-track">
+            <img src="data/comm1.png" alt="">
+            <img src="data/comm2.png" alt="">
+            <img src="data/comm3.png" alt="">
+            <img src="data/comm4.png" alt="">
+            <img src="data/comm5.png" alt="">
+            <img src="data/comm6.png" alt="">
+            <img src="data/comm7.png" alt="">
+        </div>
+    </div>
+    
+    
+    <br>
+
+    <div class="svaz" id="contact">
+        <div class="contentRightSvaz">
+            <div class="svazHeader">
+                <h2>Начнем путь к уверенности в русском языке вместе!</h2>
+                <img src="data/loveLove.png" alt="" width="80px" style="transform: rotate(-20deg);">
+            </div>
+            <br>
+            <div>
+                <div class="sendMEE">
+                    <a href="https://t.me/Repetitor_Yana_RUS" class="containerr">
+                        <p>Связаться со мной</p>
+                        <img src="data/sendie.png" alt="">
+                    </a>
+                </div>
+                <div class="sendMEE">
+                    <a href="tel:+79216248501" class="containerr">
+                        <p>Позвонить</p>
+                        <img src="data/call.png" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <img src="data/notebook.png" alt="" id="noteHidee">
+    </div>
+
+    <img src="data/scyy.png" alt="" style="width: 100%; display: block;">
+    <div class="footer">
+
+
+        <div class="footerNavigate">
+            <div class="centrir">
+                <a href="#programm" class="menu-linkW">Программы</a>
+                <a href="#contact" class="menu-linkW">Контакты</a>
+                <a href="#about" class="menu-linkW">Обо мне</a>
+                <a href="#feedback" class="menu-linkW">Отзывы</a>
+            </div>
+            <div class="buttonFooter">
+                <a href="https://t.me/russ100yana" class="selfsFooter">
+                    <div class="btnFooterMake">
+                        <img src="data/telegaME.png" alt="">
+                        <p>Telegram-канал</p>
+                    </div>
+                </a>
+                <a href="tel:+79216248501" class="selfsFooter">
+                    <div class="btnFooterMake">
+                        <p>+7 921 624 85 01</p>
+                    </div>
+                </a>
+            </div>
+            <br>
+            <hr style="margin: 0 150px;" class="her">
+            <div class="herHera"></div>
+            <br>
+            <p style="text-align: center;">Сайт защищен авторским правом <a href="https://disite-studio.pro" style="color: black;">Disite-studio</a></p>
+        </div>
+
+
+    </div>
+
+    <!-- Модальное окно (ОДНО на всю страницу) -->
+<div id="modalOverlay" class="modal-overlay" onclick="closeModalByOverlay(event)">
+    
+    <div class="modal-content">
+        <!-- Крестик закрытия -->
+        <button class="close-modal" onclick="closeModal()">&times;</button>
+        
+        <h3>Как вы хотите связаться?</h3>
+        
+        <div class="modal-buttons">
+            <a href="https://t.me/Repetitor_Yana_RUS" class="modal-link tg-link">
+                <span>Telegram</span>
+                <img src="data/sendie.png" alt="">
+            </a>
+            
+            <a href="tel:+79216248501" class="modal-link phone-link">
+                <span>Позвонить</span>
+                <img src="data/call.png" alt="">
+            </a>
+        </div>
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
+<script>
+  const track = document.getElementById('auto-track');
+  // Клонируем всё содержимое трека и добавляем в него же
+  track.innerHTML += track.innerHTML;
+</script>
+
+
+<script>
+// ОДИН скрипт для всех кнопок
+document.querySelectorAll('.bubbly-button, .zapiska').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        this.classList.remove('animate');
+        requestAnimationFrame(() => {
+            this.classList.add('animate');
+        });
+        setTimeout(() => {
+            this.classList.remove('animate');
+        }, 700);
+    });
+});
+</script>
+
+
+<script>
+// Получаем нашу единственную модалку по ID
+const overlay = document.getElementById('modalOverlay');
+
+// Функция открытия (вызывается из любой кнопки)
+function openModal() {
+    overlay.classList.add('active');
+}
+
+// Функция закрытия (вызывается крестиком)
+function closeModal() {
+    overlay.classList.remove('active');
+}
+
+// Функция закрытия при клике на темный фон
+function closeModalByOverlay(event) {
+    // Проверяем, что кликнули именно по фону, а не по самому белому окну внутри
+    if (event.target === overlay) {
+        closeModal();
+    }
+}
+</script>
+
+<script>
+// Авто-закрытие мобильного меню при клике на любую ссылку-якорь
+const burgerToggle = document.getElementById('burger-toggle');
+const mobileLinks = document.querySelectorAll('.selfach .menu-link');
+
+mobileLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        if (burgerToggle) burgerToggle.checked = false; // Просто снимаем галочку, и меню улетает
+    });
+});
+</script>
+
+
+<script>
+    function changeBanner() {
+        const img = document.querySelector('.banner');
+        if (window.innerWidth <= 768) {
+            img.src = 'data/sifonBaner.png';
+        } else {
+            img.src = 'data/banner.png';
+        }
+    }
+
+window.addEventListener('load', changeBanner);
+window.addEventListener('resize', changeBanner);
+</script>
